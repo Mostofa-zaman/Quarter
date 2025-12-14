@@ -1,0 +1,51 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root{
+    --public_sans: "Public Sans", sans-serif;
+   
+}
+@theme{
+   --font-poppins_sans: var(--public_sans);
+   --font-Nunito_sans: var(--public_sans);
+}
+
+
+
+.slick-prev,
+.slick-next {
+  display: block !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  display: none !important;
+}
+
+
+.swiper-pagination-bullet {
+    margin: 0 var(--swiper-pagination-bullet-horizontal-gap, "7px!");
+}
+
+.swiper-pagination-fraction, .swiper-pagination-custom, .swiper-horizontal > .swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal {
+    bottom: 10px;
+    top: var(--swiper-pagination-top, auto);
+    left: 23px;
+    width: 100%;
+    position: absolute;
+}
+
+  .custom-scroll::-webkit-scrollbar {
+          width: 6px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+          background-color: #FF623D;
+          border-radius: 20px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+          background-color: #FFE5DE;
+        }
