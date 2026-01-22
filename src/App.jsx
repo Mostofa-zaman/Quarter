@@ -9,7 +9,6 @@ import Home from './pages/Home'
 import Propertis from './pages/Properties';
 import Agent from './pages/Agent';
 import Blog from './pages/Blog';
-
 import Contact from './pages/Contact';
 import PropertyList from './pages/PropertyList';
 import PropertyDetails from './pages/PropertyDetails';

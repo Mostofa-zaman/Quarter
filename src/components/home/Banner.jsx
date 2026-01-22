@@ -10,7 +10,7 @@ import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 const PrevArrow = ({ onClick }) => (
   <div
     onClick={onClick}
-    className="absolute left-[-90px] top-1/2 transform -translate-y-1/2 z-50 cursor-pointer"
+    className="hidden lg:block absolute left-[-90px] top-1/2 -translate-y-1/2 z-50 cursor-pointer"
   >
     <FaArrowLeft className="text-[45px] text-black bg-white shadow-xl rounded-full p-3" />
   </div>
@@ -20,7 +20,7 @@ const PrevArrow = ({ onClick }) => (
 const NextArrow = ({ onClick }) => (
   <div
     onClick={onClick}
-    className="absolute right-[-60px] top-1/2 transform -translate-y-1/2 z-50 cursor-pointer"
+    className="hidden lg:block absolute right-[-60px] top-1/2 -translate-y-1/2 z-50 cursor-pointer"
   >
     <FaArrowRight className="text-[45px] text-black bg-white shadow-xl rounded-full p-3" />
   </div>
@@ -35,89 +35,88 @@ const Banner = () => {
     arrows: true,
     prevArrow: <PrevArrow />,
     nextArrow: <NextArrow />,
-   
   };
 
   return (
-    <section className="relative bg-[#F2F6F7] pt-60 pb-40 overflow-hidden">
+    <section className="relative bg-[#F2F6F7] pt-36 md:pt-52 lg:pt-60 pb-24 md:pb-32 lg:pb-40 overflow-hidden">
       <Container>
-
         <div className="relative">
           <Slider {...settings}>
-            
+
             {/* SLIDE 1 */}
             <div>
-              <div className="grid grid-cols-2 items-center gap-10">
+              <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+                
                 {/* LEFT TEXT */}
-                <div>
-                  <h6 className="flex items-center font-Nunito_sans text-[16px] gap-3">
+                <div className="text-center md:text-left">
+                  <h6 className="flex justify-center md:justify-start items-center font-Nunito_sans text-[16px] gap-3">
                     <icons.IoIosHome size={20} color="red" />
                     Real Estate Agency
                   </h6>
 
-                  <h1 className="font-poppins_sans font-bold text-[42px] md:text-[55px] leading-[50px] md:leading-[60px] pt-4">
+                  <h1 className="font-poppins_sans font-bold text-[32px] sm:text-[38px] md:text-[48px] lg:text-[55px] leading-tight pt-4">
                     Find Your Dream <br /> House By Us
                   </h1>
 
-                  <p className="font-Nunito_sans text-[16px] max-w-[350px] py-4">
+                  <p className="font-Nunito_sans text-[16px] max-w-[350px] mx-auto md:mx-0 py-4">
                     Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                   </p>
 
-                  <div className="flex items-center gap-8 mt-4">
-                    <button className="bg-[#FF5A3C] text-white py-4 px-8 rounded cursor-pointer">
+                  <div className="flex justify-center md:justify-start items-center gap-6 mt-4 flex-wrap">
+                    <button className="bg-[#FF5A3C] text-white py-3 md:py-4 px-6 md:px-8 rounded cursor-pointer">
                       View Properties
                     </button>
 
-                    <div className="shadow-xl rounded-full p-6 cursor-pointer">
+                    <div className="shadow-xl rounded-full p-5 md:p-6 cursor-pointer">
                       <icons.IoMdPlay color="red" size={22} />
                     </div>
                   </div>
                 </div>
 
                 {/* RIGHT IMAGE */}
-                <div>
-                  <img src={ban} alt="banner" className="w-full" />
+                <div className="mt-10 md:mt-0">
+                  <img src={ban} alt="banner" className="w-full max-w-[500px] mx-auto" />
                 </div>
               </div>
             </div>
 
-            {/* SLIDE 2 - duplicate with different text */}
+            {/* SLIDE 2 */}
             <div>
-              <div className="grid grid-cols-2 items-center gap-10">
-                <div>
-                  <h6 className="flex items-center font-Nunito_sans text-[16px] gap-3">
+              <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+                
+                <div className="text-center md:text-left">
+                  <h6 className="flex justify-center md:justify-start items-center font-Nunito_sans text-[16px] gap-3">
                     <icons.IoIosHome size={20} color="red" />
                     Hot Selection
                   </h6>
 
-                  <h1 className="font-poppins_sans font-bold text-[42px] md:text-[55px] leading-[50px] md:leading-[60px] pt-4">
+                  <h1 className="font-poppins_sans font-bold text-[32px] sm:text-[38px] md:text-[48px] lg:text-[55px] leading-tight pt-4">
                     Explore Premium <br /> Modern Apartments
                   </h1>
 
-                  <p className="font-Nunito_sans text-[16px] max-w-[350px] py-4">
+                  <p className="font-Nunito_sans text-[16px] max-w-[350px] mx-auto md:mx-0 py-4">
                     Best rated homes with luxury living experience.
                   </p>
 
-                  <div className="flex items-center gap-8 mt-4">
-                    <button className="bg-[#FF5A3C] text-white py-4 px-8 rounded cursor-pointer">
+                  <div className="flex justify-center md:justify-start items-center gap-6 mt-4 flex-wrap">
+                    <button className="bg-[#FF5A3C] text-white py-3 md:py-4 px-6 md:px-8 rounded cursor-pointer">
                       Discover Now
                     </button>
 
-                    <div className="shadow-xl rounded-full p-6 cursor-pointer">
+                    <div className="shadow-xl rounded-full p-5 md:p-6 cursor-pointer">
                       <icons.IoMdPlay color="red" size={22} />
                     </div>
                   </div>
                 </div>
 
-                <div>
-                  <img src={ban} alt="banner" className="w-full" />
+                <div className="mt-10 md:mt-0">
+                  <img src={ban} alt="banner" className="w-full max-w-[500px] mx-auto" />
                 </div>
               </div>
             </div>
 
           </Slider>
         </div>
-
       </Container>
     </section>
   );
