@@ -1,5 +1,6 @@
 import React from "react";
 import Container from "../CommonComponents/Container";
+
 const reviewsData = [
   {
     id: 1,
@@ -21,18 +22,22 @@ const reviewsData = [
 
 const PropertyDetailsReview = () => {
   return (
-    <section className="pb-30">
+    <section className="pb-16 md:pb-30">
       <Container>
-        <div className="grid grid-cols-[65%]">
+        {/* wrapper */}
+        <div className="grid grid-cols-1 lg:grid-cols-[65%]">
           <div>
-            <h2 className="text-xl font-semibold mb-4 border-l-4 border-orange-500 pl-3">
+            <h2 className="text-xl font-semibold mb-6 border-l-4 border-orange-500 pl-3">
               Reviews
             </h2>
 
             {reviewsData.map((review) => (
-              <div key={review.id} className="flex space-x-4 mb-6">
+              <div
+                key={review.id}
+                className="flex flex-col sm:flex-row gap-4 mb-8"
+              >
                 {/* Avatar */}
-                <div className="w-12 h-12 rounded-full bg-gray-300" />
+                <div className="w-12 h-12 rounded-full bg-gray-300 shrink-0" />
 
                 <div>
                   <h3 className="font-semibold">{review.name}</h3>
@@ -48,9 +53,11 @@ const PropertyDetailsReview = () => {
 
                   <p className="text-gray-500 text-sm">{review.date}</p>
 
-                  <p className="text-gray-700 mt-1">{review.comment}</p>
+                  <p className="text-gray-700 mt-2 leading-relaxed">
+                    {review.comment}
+                  </p>
 
-                  <hr className="mt-4" />
+                  <hr className="mt-5" />
                 </div>
               </div>
             ))}

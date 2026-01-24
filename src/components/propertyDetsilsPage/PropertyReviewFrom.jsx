@@ -5,8 +5,8 @@ const PropertyReviewFrom = () => {
   return (
     <section className="pb-30">
       <Container>
-        <div className="grid grid-cols-[60%]">
-          <div className="bg-gray-50 p-6 rounded-lg">
+        <div className="grid grid-cols-1">
+          <div className="bg-gray-50 p-4 sm:p-6 rounded-lg">
             <h2 className="text-xl font-semibold mb-4 border-l-4 border-orange-500 pl-3">
               Write A Review
             </h2>
@@ -18,7 +18,7 @@ const PropertyReviewFrom = () => {
                   <label className="text-sm font-medium">Your Name*</label>
                   <input
                     type="text"
-                    className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-1"
+                    className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-2 px-2 sm:px-3 rounded-sm"
                   />
                 </div>
 
@@ -26,7 +26,7 @@ const PropertyReviewFrom = () => {
                   <label className="text-sm font-medium">Email Address</label>
                   <input
                     type="email"
-                    className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-1"
+                    className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-2 px-2 sm:px-3 rounded-sm"
                   />
                 </div>
               </div>
@@ -35,14 +35,14 @@ const PropertyReviewFrom = () => {
               <div>
                 <label className="text-sm font-medium">Write Comment</label>
                 <textarea
-                  className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-1"
-                  rows="3"
+                  className="w-full mt-1 border-b border-gray-300 focus:border-orange-500 outline-none py-2 px-2 sm:px-3 rounded-sm resize-none"
+                  rows="4"
                 ></textarea>
               </div>
 
               {/* Checkbox */}
-              <div className="flex items-center space-x-2 text-sm">
-                <input type="checkbox" />
+              <div className="flex items-start space-x-2 text-sm">
+                <input type="checkbox" className="mt-1" />
                 <span>
                   Save my name, email, and website in this browser for the next
                   time.
@@ -52,7 +52,7 @@ const PropertyReviewFrom = () => {
               {/* Submit Button */}
               <button
                 type="submit"
-                className="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600"
+                className="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600 transition w-full md:w-auto"
               >
                 Post Comment
               </button>

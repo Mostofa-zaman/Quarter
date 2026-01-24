@@ -2,8 +2,7 @@ import React, { useState } from "react";
 import Container from "../CommonComponents/Container";
 import logo from "../../assets/image/logo.png";
 import { NavLink } from "react-router-dom";
-import { icons } from "../helpers/IconProvider";
-
+import {icons} from '../helpers/IconProvider';
 
 const Menu = () => {
   const [open, setOpen] = useState(false);
@@ -15,7 +14,6 @@ const Menu = () => {
 
   return (
     <>
-      {/* ===== MAIN NAVBAR ===== */}
       <section className="py-6 fixed top-20 z-[100] bg-white w-full shadow">
         <Container>
           <div className="flex justify-between items-center">
@@ -75,7 +73,6 @@ const Menu = () => {
           open ? "translate-x-0" : "-translate-x-full"
         }`}
       >
-        {/* HEADER */}
         <div className="flex justify-between items-center px-5 py-4 border-b">
           <h2 className="font-poppins_sans font-bold text-[22px]">Menu</h2>
           <icons.IoClose

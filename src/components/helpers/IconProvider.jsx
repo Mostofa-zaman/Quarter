@@ -4,8 +4,10 @@ import { CiSearch, CiTwitter } from "react-icons/ci";
 import { FaCalendarAlt, FaCarAlt, FaEnvelope, FaFacebookF, FaGooglePlusG, FaGreaterThan, FaHome, FaInstagram, FaPinterestP, FaPlus, FaRegCommentDots, FaRegHeart, FaUser, FaVimeoV } from "react-icons/fa";
 import { FaArrowRightLong, FaHeartCirclePlus, FaLocationDot, FaRegCirclePlay, FaSliders } from "react-icons/fa6";
 import { FiArrowRight, FiChevronDown, FiMail, FiMessageSquare, FiPhone, FiUser } from "react-icons/fi";
-import { GiMailbox, GiVolcano } from "react-icons/gi";
+import {  GiVolcano } from "react-icons/gi";
+import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { IoIosHome, IoIosStarOutline, IoMdPlay } from "react-icons/io";
+import { IoClose } from "react-icons/io5";
 import { LiaBedSolid } from "react-icons/lia";
 import { LuMessageCircleMore } from "react-icons/lu";
 import { MdCheckBoxOutlineBlank, MdKeyboardArrowDown, MdPayment, MdPersonOutline } from "react-icons/md";
@@ -59,7 +61,9 @@ const icons = {
   FiArrowRight,
 FaUser, 
 FaEnvelope, 
-FaRegCommentDots
+FaRegCommentDots,
+IoClose,
+HiOutlineMenuAlt3,
 
 }
 export { icons };
