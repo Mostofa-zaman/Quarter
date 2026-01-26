@@ -1,32 +1,30 @@
-import propertylistimg from '../../assets/image/propertylistimg.png'
+import propertylistimg from "../../assets/image/propertylistimg.png";
 import { FiHeart, FiRepeat, FiArrowUpRight } from "react-icons/fi";
+
 const PropertyListReusable = () => {
   return (
-    
-          
-   
-     <div className="w-full  bg-white rounded-xl shadow-md overflow-hidden flex p-4 gap-4">
-      
+    <div className="w-full bg-white rounded-xl shadow-md overflow-hidden flex flex-col sm:flex-row p-4 gap-4">
+
       {/* Left Image */}
-      <div className="w-1/3">
+      <div className="w-full sm:w-1/3">
         <img
           src={propertylistimg}
-          className="w-full  object-contain rounded-lg"
+          className="w-full h-full object-contain rounded-lg"
           alt="property"
         />
       </div>
 
       {/* Right Content */}
-      <div className="w-2/3 flex flex-col justify-between">
-        
+      <div className="w-full sm:w-2/3 flex flex-col justify-between">
+
         {/* Top Row */}
-        <div className="flex justify-between items-start">
+        <div className="flex flex-col sm:flex-row justify-between items-start gap-3">
           <div>
             <p className="text-orange-500 font-semibold text-sm">For Sale</p>
-            <h2 className="text-2xl font-bold text-gray-900">
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900">
               Dining House Big Light
             </h2>
-            <p className="text-gray-500 flex items-center gap-1 mt-1">
+            <p className="text-gray-500 flex items-center gap-1 mt-1 text-sm">
               📍 Belmont Gardens, Chicago
             </p>
           </div>
@@ -38,19 +36,19 @@ const PropertyListReusable = () => {
         </div>
 
         {/* Features */}
-        <div className="flex gap-6 mt-3 text-gray-700">
+        <div className="flex flex-wrap gap-4 mt-3 text-gray-700 text-sm">
           <p><span className="font-bold">3</span> Bedrooms</p>
           <p><span className="font-bold">2</span> Bedrooms</p>
           <p><span className="font-bold">3450</span> Sq Ft</p>
         </div>
 
         {/* Bottom Row */}
-        <div className="flex justify-between items-center mt-4">
-          
+        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mt-4 gap-3">
+
           {/* Agent */}
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 bg-gray-300 rounded-full"></div>
-            <p className="text-gray-700">Agent Pakulla</p>
+            <p className="text-gray-700 text-sm">Agent Pakulla</p>
           </div>
 
           {/* Icons */}
@@ -69,7 +67,7 @@ const PropertyListReusable = () => {
 
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default PropertyListReusable
+export default PropertyListReusable;

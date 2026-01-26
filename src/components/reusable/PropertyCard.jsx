@@ -1,16 +1,16 @@
-
 import card from '../../assets/image/propertycardimg.png'
 import { icons } from "../helpers/IconProvider";
+
 const PropertyCard = () => {
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden w-[420px] h-[500px]">
+    <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden w-full max-w-[420px]">
       
       {/* Image Section */}
       <div className="relative h-56 w-full">
         <img
           src={card}
           alt="property"
-          className="w-full h-full object-center"
+          className="w-full h-full object-cover"
         />
 
         {/* Circle Icon Top Right */}
@@ -21,7 +21,9 @@ const PropertyCard = () => {
       <div className="p-5">
 
         {/* Status */}
-        <p className="text-sm text-orange-500 font-semibold mb-1">For Rent</p>
+        <p className="text-sm text-orange-500 font-semibold mb-1">
+          For Rent
+        </p>
 
         {/* Title */}
         <h3 className="text-[20px] font-semibold text-[#002B4E]">
@@ -35,23 +37,14 @@ const PropertyCard = () => {
         </div>
 
         {/* Features */}
-        <div className="flex items-center gap-5 text-gray-700 text-sm mt-3">
-          <div className="flex items-center gap-1">
+        <div className="flex flex-wrap gap-4 text-gray-700 text-sm mt-3">
           <span>3 Bedrooms</span>
-          </div>
-
-          <div className="flex items-center gap-1">
-           <span>2 Bathrooms</span>
-          </div>
-
-          <div className="flex items-center gap-1">
-            <span>3450 Sq Ft</span>
-          </div>
+          <span>2 Bathrooms</span>
+          <span>3450 Sq Ft</span>
         </div>
 
         {/* Bottom icons */}
-        <div className="flex items-center gap-4 text-gray-600 text-lg mt-4 border-b border-gray-200 pb-6 w-full
-        ">
+        <div className="flex items-center gap-4 text-gray-600 text-lg mt-4 border-b border-gray-200 pb-5">
           <icons.BsArrowsAngleContract className="cursor-pointer hover:text-orange-500 duration-150" />
           <icons.FaHeartCirclePlus className="cursor-pointer hover:text-orange-500 duration-150" />
           <icons.FaPlus size={14} className="cursor-pointer hover:text-orange-500 duration-150" />
@@ -60,19 +53,11 @@ const PropertyCard = () => {
         {/* Price */}
         <p className="text-orange-500 font-bold text-[22px] mt-4">
           $ 349,00
-          <span className="text-sm font-normal">/Month</span>
+          <span className="text-sm font-normal text-gray-500"> /Month</span>
         </p>
       </div>
     </div>
-  
   )
 }
 
 export default PropertyCard;
-
-
-
-
-
-
-

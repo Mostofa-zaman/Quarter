@@ -1,68 +1,59 @@
-import React from 'react'
-import Container from '../CommonComponents/Container'
+import React from "react";
+import Container from "../CommonComponents/Container";
 import { icons } from "../helpers/IconProvider";
-import card from '../../assets/image/propertycardimg.png'
 import { FaSearch } from "react-icons/fa";
-import PropertyListReusable from '../reusable/PropertyListReusable';
-
+import PropertyListReusable from "../reusable/PropertyListReusable";
 
 const PropertyListInformation = () => {
   return (
-    <section className='pb-[200px]'>
-        <Container>
-        
-                 <div className="grid grid-cols-2 pb-10 justify-between">
-            <div className="pt-20">
-              <h2 className="text-[22px] font-poppins_sans font-bold">
-                Advance Information
-              </h2>
-              <p className="font-Nunito_sans text-[12px] font-normal ">
-                About 9,620 results (0.62 seconds){" "}
-              </p>
-            </div>
-            <div className="pt-20 flex gap-8 justify-end items-center">
-              <div className="flex items-center gap-2">
-                <div className="">
-                  <p>Per Page:</p>
-                </div>
+    <section className="pb-24 md:pb-[200px]">
+      <Container>
 
-                <select
-                  name=""
-                  id=""
-                  className=" px-2 py-2 outline-0 border-2 "
-                >
-                  <option value="num">12</option>
-                  <option value="num">16</option>
-                  <option value="num"> 14</option>
-                  <option value="num">18</option>
-                  <option value="num">20</option>
-                </select>
-              </div>
-              <div className=" flex gap-4 items-center">
-                <p>Sort By:</p>
-
-                <select
-                  name=""
-                  id=""
-                  className=" px-2 py-2 outline-0 border-2 "
-                >
-                  <option value="num">Best Match</option>
-                  <option value="num">16</option>
-                  <option value="num"> 14</option>
-                  <option value="num">18</option>
-                  <option value="num">20</option>
-                </select>
-              </div>
-              <div className="flex items-center gap-4">
-                <icons.FaSliders />
-                <icons.FaSliders />
-              </div>
-            </div>
+        {/* ===== Header ===== */}
+        <div className="grid grid-cols-1 md:grid-cols-2 pb-10 gap-6">
+          <div className="pt-10 md:pt-20">
+            <h2 className="text-[22px] font-poppins_sans font-bold">
+              Advance Information
+            </h2>
+            <p className="font-Nunito_sans text-[12px]">
+              About 9,620 results (0.62 seconds)
+            </p>
           </div>
 
-          <div className="">
-            <div className="grid grid-cols-[30%68%] justify-between gap-x-4">
-            <div className=" shadow p-4 h-fit ">
+          <div className="pt-4 md:pt-20 flex flex-wrap md:flex-nowrap gap-4 md:gap-8 md:justify-end items-center">
+            <div className="flex items-center gap-2">
+              <p>Per Page:</p>
+              <select className="px-2 py-2 outline-0 border-2">
+                <option>12</option>
+                <option>16</option>
+                <option>14</option>
+                <option>18</option>
+                <option>20</option>
+              </select>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <p>Sort By:</p>
+              <select className="px-2 py-2 outline-0 border-2">
+                <option>Best Match</option>
+                <option>Low Price</option>
+                <option>High Price</option>
+              </select>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <icons.FaSliders />
+              <icons.FaSliders />
+            </div>
+          </div>
+        </div>
+
+        {/* ===== Main Grid ===== */}
+        <div className="grid grid-cols-1 lg:grid-cols-[30%_68%] gap-6">
+
+          {/* ===== Sidebar ===== */}
+          <div className="shadow p-4 h-fit">
+             <div className=" shadow p-4 h-fit ">
               <div className="flex justify-between border-b   ">
                 <div className="">
                   <h3 className="font-poppins_sans font-bold text-[16px] ">
@@ -336,42 +327,56 @@ const PropertyListInformation = () => {
                 </div>
               </div>
             </div>
+          </div>
 
-            {/*     search bar       */}
-            <div className="">
-              <div className="flex items-center bg-white  rounded-xl p-4 mb-6 shadow-sm">
-                <input
-                  type="text"
-                  placeholder="Search For More Properties"
-                  className="flex-1 outline-none text-sm"
-                />
-                <FaSearch className="w-5 h-5 text-gray-500" />
-              </div>
-             <div className="grid w-full gap-y-6">
-               <PropertyListReusable/>
-               <PropertyListReusable/>
-               <PropertyListReusable/>
-               <PropertyListReusable/>
-               <PropertyListReusable/>
-               <PropertyListReusable/>
-               
-             </div>
-              <div className="flex justify-center mt-10 gap-4 text-sm ">
-        <button className="px-3 py-1.5 border  bg-slate-400 hover:bg-slate-600 text-white text-2xl  rounded-full">←</button>
-        <button className="px-3 py-1.5  border rounded-full hover:bg-orange-500">1</button>
-        <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">2</button>
-        <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">3</button>
-        <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">4</button>
-        <button className="px-3 py-1.5 border bg-slate-400 hover:bg-slate-600 text-white text-2xl rounded-full">→</button>
-      </div>
+          {/* ===== List Content ===== */}
+          <div>
+            {/* Search */}
+            <div className="flex items-center bg-white rounded-xl p-4 mb-6 shadow-sm">
+              <input
+                type="text"
+                placeholder="Search For More Properties"
+                className="flex-1 outline-none text-sm"
+              />
+              <FaSearch className="w-5 h-5 text-gray-500" />
             </div>
-            {/*     search bar       */}
+
+            {/* Property List */}
+            <div className="grid gap-y-6">
+              <PropertyListReusable />
+              <PropertyListReusable />
+              <PropertyListReusable />
+              <PropertyListReusable />
+              <PropertyListReusable />
+              <PropertyListReusable />
+            </div>
+
+            {/* Pagination */}
+            <div className="flex justify-center mt-10 gap-3 text-sm flex-wrap">
+              <button className="px-3 py-1.5 border bg-slate-400 hover:bg-slate-600 text-white text-xl rounded-full">
+                ←
+              </button>
+              <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">
+                1
+              </button>
+              <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">
+                2
+              </button>
+              <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">
+                3
+              </button>
+              <button className="px-3 py-1.5 border rounded-full hover:bg-orange-500">
+                4
+              </button>
+              <button className="px-3 py-1.5 border bg-slate-400 hover:bg-slate-600 text-white text-xl rounded-full">
+                →
+              </button>
+            </div>
           </div>
-          </div>
-        
-        </Container>
+        </div>
+      </Container>
     </section>
-  )
-}
+  );
+};
 
 export default PropertyListInformation;

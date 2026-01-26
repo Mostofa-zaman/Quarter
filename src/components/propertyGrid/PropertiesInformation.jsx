@@ -52,8 +52,280 @@ const PropertiesInformation = () => {
           
           {/* ===== Sidebar ===== */}
           <div className="shadow p-4 h-fit">
-            {/* sidebar content unchanged */}
-            {/* তোমার existing sidebar code এখানেই থাকবে */}
+           <div className=" shadow p-4 h-fit ">
+              <div className="flex justify-between border-b   ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Property Type
+                  </h3>
+                  <h5 className="flex pb-3.5 pt-4  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    House
+                  </h5>
+                  <h5 className="flex  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Apartment
+                  </h5>
+                  <h5 className="flex pt-3.5 pb-3.5  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Single Family
+                  </h5>
+                  <h5 className="flex   items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Office Villa
+                  </h5>
+                  <h5 className="flex  pt-3.5 pb-3.5 items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Luxary Home
+                  </h5>
+                  <h5 className="flex   items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Studio
+                  </h5>
+                </div>
+                <div className="flex gap-4">
+                  <div className="pt-10">
+                    <h6 className="font-poppins_sans font-normal text-[14px]">
+                      3,924
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5  font-poppins_sans font-normal text-[14px]">
+                      3,610
+                    </h6>
+                    <h6 className=" font-poppins_sans font-normal text-[14px]">
+                      2,912
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5 font-poppins_sans font-normal text-[14px]">
+                      2,687
+                    </h6>
+                    <h6 className="  font-poppins_sans font-normal text-[14px]">
+                      1,853
+                    </h6>
+                    <h6 className="pt-3.5 pb-8 font-poppins_sans font-normal text-[14px]">
+                      893
+                    </h6>
+                  </div>
+                  <div className="bg-[#ff00003a] h-[203px]  relative  mt-8">
+                    <icons.MdKeyboardArrowDown
+                      size={20}
+                      className="absolute -top-8 -right-1"
+                    />
+                    3
+                    <data className=" bg-[#ff0000c7] h-10 absolute  right-0">
+                      3
+                    </data>
+                  </div>
+                </div>
+              </div>
+              <div className="flex justify-between border-b pt-8 ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Amenities
+                  </h3>
+                  <h5 className="flex pb-3.5 pt-4  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Dishwasher
+                  </h5>
+                  <h5 className="flex  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Floor Coverings
+                  </h5>
+                  <h5 className="flex pt-3.5 pb-3.5  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Internet
+                  </h5>
+                  <h5 className="flex   items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Build Wardrobes
+                  </h5>
+                  <h5 className="flex  pt-3.5 pb-3.5 items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Supermarket
+                  </h5>
+                  <h5 className="flex   items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Kids Zone
+                  </h5>
+                </div>
+                <div className="flex gap-4">
+                  <div className="pt-10">
+                    <h6 className="font-poppins_sans font-normal text-[14px]">
+                      3,924
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5  font-poppins_sans font-normal text-[14px]">
+                      3,610
+                    </h6>
+                    <h6 className=" font-poppins_sans font-normal text-[14px]">
+                      2,912
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5 font-poppins_sans font-normal text-[14px]">
+                      2,687
+                    </h6>
+                    <h6 className="  font-poppins_sans font-normal text-[14px]">
+                      1,853
+                    </h6>
+                    <h6 className="pt-3.5 pb-8 font-poppins_sans font-normal text-[14px]">
+                      893
+                    </h6>
+                  </div>
+                  <div className="bg-[#ff00003a] h-[203px]  relative  mt-8">
+                    <icons.MdKeyboardArrowDown
+                      size={20}
+                      className="absolute -top-8 -right-1"
+                    />
+                    3
+                    <data className=" bg-[#ff0000c7] h-10 absolute  right-0">
+                      3
+                    </data>
+                  </div>
+                </div>
+              </div>
+              <div className="flex justify-between border-b  pt-8 ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Price Renge
+                  </h3>
+                  <h5 className="flex pb-3.5 pt-4  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Low Budget
+                  </h5>
+                  <h5 className="flex  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Medium
+                  </h5>
+                  <h5 className="flex pt-3.5   items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    High Budget
+                  </h5>
+                </div>
+                <div className="flex gap-4">
+                  <div className="pt-10">
+                    <h6 className="font-poppins_sans font-normal text-[14px]">
+                      3,924
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5  font-poppins_sans font-normal text-[14px]">
+                      3,610
+                    </h6>
+                    <h6 className=" pb-8 font-poppins_sans font-normal text-[14px]">
+                      2,912
+                    </h6>
+                  </div>
+                  <div className="bg-[#ff00003a] h-[100px]  relative  mt-8">
+                    <icons.MdKeyboardArrowDown
+                      size={20}
+                      className="absolute -top-8 -right-1"
+                    />
+                    3
+                    <data className=" bg-[#ff0000c7] h-10absolute  right-0">
+                      3
+                    </data>
+                  </div>
+                </div>
+              </div>
+              <div className="flex justify-between border-b pt-9 ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Price/SQ Ft Filter
+                  </h3>
+                  <div className="bg-[#FF5A3C] w-40 h-1.5 rounded-2xl my-2 ">
+                    .
+                  </div>
+                  <h5 className="flex pb-8  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    From $0 to $8000
+                  </h5>
+                </div>
+              </div>
+              <div className="flex justify-between border-b pt-8  ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Bed/bath
+                  </h3>
+                  <h5 className="flex pb-3.5 pt-4  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Single
+                  </h5>
+                  <h5 className="flex  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Double
+                  </h5>
+                  <h5 className="flex pt-3.5 pb-3.5  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Up To 3
+                  </h5>
+                  <h5 className="flex  pb-3.5  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Up To 5
+                  </h5>
+                </div>
+                <div className="flex gap-4">
+                  <div className="pt-10">
+                    <h6 className="font-poppins_sans font-normal text-[14px]">
+                      3,924
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5  font-poppins_sans font-normal text-[14px]">
+                      3,610
+                    </h6>
+                    <h6 className=" font-poppins_sans font-normal text-[14px]">
+                      2,912
+                    </h6>
+                    <h6 className="pt-3.5 pb-8 font-poppins_sans font-normal text-[14px]">
+                      2,687
+                    </h6>
+                  </div>
+                  <div className="bg-[#ff00003a] h-[130px]  relative  mt-8">
+                    <icons.MdKeyboardArrowDown
+                      size={20}
+                      className="absolute -top-8 -right-1"
+                    />
+                    3
+                    <data className=" bg-[#ff0000c7] h-10 absolute  right-0">
+                      3
+                    </data>
+                  </div>
+                </div>
+              </div>
+              <div className="flex justify-between border-b pt-8 pb-8 ">
+                <div className="">
+                  <h3 className="font-poppins_sans font-bold text-[16px] ">
+                    Catagory
+                  </h3>
+                  <h5 className="flex pb-3.5 pt-4  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Buying
+                  </h5>
+                  <h5 className="flex  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Renting
+                  </h5>
+                  <h5 className="flex pt-3.5 pb-3.5  items-center gap-3 font-poppins_sans font-normal text-[14px]">
+                    <icons.MdCheckBoxOutlineBlank />
+                    Selling
+                  </h5>
+                </div>
+                <div className="flex gap-4">
+                  <div className="pt-10">
+                    <h6 className="font-poppins_sans font-normal text-[14px]">
+                      3,924
+                    </h6>
+                    <h6 className="pt-3.5 pb-3.5  font-poppins_sans font-normal text-[14px]">
+                      3,610
+                    </h6>
+                    <h6 className=" font-poppins_sans font-normal text-[14px]">
+                      2,912
+                    </h6>
+                  </div>
+                  <div className="bg-[#ff00003a] h-[100px]  relative  mt-8">
+                    <icons.MdKeyboardArrowDown
+                      size={20}
+                      className="absolute -top-8 -right-1"
+                    />
+                    3
+                    <data className=" bg-[#ff0000c7] h-10 absolute  right-0">
+                      3
+                    </data>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* ===== Property Section ===== */}

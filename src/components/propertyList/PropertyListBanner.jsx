@@ -1,15 +1,15 @@
-import React from "react";
 import Container from "../CommonComponents/Container";
-import { icons } from "../helpers/IconProvider";
-
-import banimg from "../../assets/image/abbanimg.png";
 import PropertyBannersReusable from "../reusable/PropertyBannersReusable";
 
 const PropertyListBanner = () => {
   return (
-    <section className="bg-sky-200">
+    <section className="bg-sky-200 py-8 sm:py-12 md:py-16">
       <Container>
-        <PropertyBannersReusable title="Properties List" pera="Pages" peratwo="Properties List"/>
+        <PropertyBannersReusable
+          title="Properties List"
+          pera="Pages"
+          peratwo="Properties List"
+        />
       </Container>
     </section>
   );
