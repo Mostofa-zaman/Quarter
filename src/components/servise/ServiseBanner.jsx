@@ -4,12 +4,14 @@ import PropertyBannersReusable from '../reusable/PropertyBannersReusable'
 
 const ServiseBanner = () => {
   return (
-    <section>
-        <Container>
-            <div className="">
-                <PropertyBannersReusable title='Service page' pera='page' peratwo='page'/>
-            </div>
-        </Container>
+    <section className="bg-sky-200 py-16">
+      <Container>
+        <PropertyBannersReusable
+          title="Service Page"
+          pera="Pages"
+          peratwo="Service"
+        />
+      </Container>
     </section>
   )
 }

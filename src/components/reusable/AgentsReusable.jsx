@@ -1,38 +1,47 @@
 import React from 'react'
-import leadingone from '../../assets/image/leading.png'
 import { icons } from '../helpers/IconProvider'
-const AgentsReusable = ({title , pera , img}) => {
-    return (
-        <div>
 
-            <div className='flex justify-center p-5'>
-                <div className='bg-[#7770703c] rounded relative p-3'>
-                    <div >
-                        <picture>
-                            <img className=" w-[335px] h-[460px]" src={img} alt="" />
-                        </picture>
-                    </div>
+const AgentsReusable = ({ title, pera, img }) => {
+  return (
+    <div className="flex justify-center px-4">
+      <div className="relative bg-[#7770703c] rounded-xl p-4 max-w-[360px] w-full">
 
-                    <div className="bg-white absolute -bottom-15 left-8 rounded w-[296px]  h-[130px] flex gap-10 items-center shadow">
-                        <div className="pl-2.5  ">
-                            <div className="bg-[#FF5A3C] w-[33px] h-[105px] rounded pt-3 px-1.5 ">
+        {/* Agent Image */}
+        <img
+          src={img}
+          alt={title}
+          className="w-full h-[420px] object-cover rounded-lg"
+        />
 
-                                <icons.FaFacebookF color='white' />
-                                <div className="bg-amber-50 rounded-full items-center justify-center text-center mx-auto w-5 h-5">
-                                    <icons.CiTwitter className='mt-4 ' color='red' />
-                                </div>
-                                <icons.FaPinterestP className='mt-3.5' color='white' />
-                            </div>
-                        </div>
-                        <div className="text-center">
-                            <h4 className='font-poppins_sans font-bold text-[18px] border-b-1  '>{title}</h4>
-                            <p className='font-Nunito_sans  font-normal text-[14px]'>{pera}</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        {/* Info Card */}
+        <div className="
+          bg-white absolute left-1/2 -bottom-16
+          -translate-x-1/2
+          rounded-xl shadow-lg
+          w-[90%] max-w-[300px]
+          flex items-center gap-4 p-4
+        ">
+          
+          {/* Social Bar */}
+          <div className="bg-[#FF5A3C] w-9 h-[100px] rounded flex flex-col items-center justify-center gap-3">
+            <icons.FaFacebookF className="text-white text-sm" />
+            <icons.CiTwitter className="text-white text-sm" />
+            <icons.FaPinterestP className="text-white text-sm" />
+          </div>
+
+          {/* Text */}
+          <div className="text-left">
+            <h4 className="font-poppins_sans font-bold text-[16px] text-gray-900">
+              {title}
+            </h4>
+            <p className="font-Nunito_sans text-[14px] text-gray-500">
+              {pera}
+            </p>
+          </div>
         </div>
-    )
+      </div>
+    </div>
+  )
 }
 
 export default AgentsReusable
